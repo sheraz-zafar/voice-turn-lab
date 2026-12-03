@@ -1,0 +1,9 @@
+{"turn_id":"sample-a","event":"speech_end","ts_ms":100}
+{"turn_id":"sample-b","event":"speech_end","ts_ms":150}
+{"turn_id":"sample-a","event":"transcript_final","ts_ms":220}
+{"turn_id":"sample-a","event":"response_start","ts_ms":300}
+{"turn_id":"sample-b","event":"interrupted","ts_ms":360}
+{"turn_id":"sample-a","event":"audio_first","ts_ms":530}
+{"turn_id":"sample-a","event":"audio_end","ts_ms":900}
+{"turn_id":"sample-c","event":"speech_end","ts_ms":1000}
+{"turn_id":"sample-c","event":"transcript_final","ts_ms":1190}
